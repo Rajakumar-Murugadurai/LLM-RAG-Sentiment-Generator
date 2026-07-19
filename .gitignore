@@ -1,0 +1,36 @@
+# Compiled Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Model weights & checkpoints (large files)
+fine_tuned_model/
+fine_tuning/checkpoints/
+fine_tuning/data/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.arrow
+
+# Generated documentation
+*.docx
+*.zip
+
+# Video script (not code)
+Video_Script.txt
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Virtual environment
+venv/
+.env/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+

@@ -1,0 +1,158 @@
+===========================================================
+INDO-ITALIAN RESTAURANT - RESTAURANT OPERATIONS MANUAL
+===========================================================
+
+SECTION 1: GENERAL INFORMATION
+-------------------------------
+Indo-Italian Restaurant is a premium Italian restaurant located at Chennai District, TamilNadu.
+Established in 2015, we pride ourselves on authentic Italian cuisine made with locally sourced ingredients.
+Our restaurant seats 120 guests across the main dining room, outdoor patio, and two private dining rooms.
+The restaurant is owned and operated by the Rossi Family with Head Chef Marco Rossi leading the kitchen.
+
+SECTION 2: OPERATING HOURS
+----------------------------
+Monday to Thursday: 11:00 AM - 9:30 PM
+Friday to Saturday: 11:00 AM - 10:30 PM
+Sunday: 12:00 PM - 9:00 PM
+Holiday hours may vary. The restaurant is closed on Thanksgiving and Christmas Day.
+Lunch service: 11:00 AM - 3:00 PM
+Dinner service: 5:00 PM - Close
+Happy Hour: 4:00 PM - 6:00 PM (Weekdays only) — 20% off appetizers and cocktails.
+
+SECTION 3: MENU OVERVIEW
+--------------------------
+Appetizers:
+- Bruschetta Classica: Toasted bread with fresh tomatoes, basil, garlic, and olive oil — ₹999
+- Calamari Fritti: Crispy fried calamari with marinara sauce — ₹1,199
+- Caprese Salad: Fresh mozzarella, heirloom tomatoes, basil, balsamic glaze — ₹1,099
+- Arancini: Stuffed risotto balls with mozzarella and meat ragù — ₹899
+- Garlic Bread: Toasted ciabatta with garlic butter and herbs — ₹499
+- Minestrone Soup: Classic Italian vegetable soup with pasta — ₹599
+- Antipasto Platter: Selection of cured meats, olives, cheese, and pickled vegetables — ₹1,499
+- Mushroom Crostini: Sautéed wild mushrooms on toasted sourdough with truffle oil — ₹899
+
+Pasta:
+- Truffle Mushroom Risotto (Signature Dish): Arborio rice, wild mushrooms, black truffle, parmesan — ₹1,999
+- Spaghetti Carbonara: Guanciale, egg yolk, pecorino romano, black pepper — ₹1,499
+- Penne Arrabbiata: Spicy tomato sauce, garlic, red chili flakes — ₹1,299 (Vegan option available)
+- Fettuccine Alfredo: Creamy parmesan sauce with grilled chicken — ₹1,699
+- Lobster Ravioli: Handmade ravioli stuffed with lobster in saffron cream sauce — ₹2,399
+- Lasagna Bolognese: Layers of pasta, beef ragù, béchamel, and mozzarella — ₹1,599
+- Gnocchi al Pesto: Potato gnocchi with fresh basil pesto and pine nuts — ₹1,399
+- Spaghetti Aglio e Olio: Garlic, olive oil, chili flakes, parsley — ₹1,099 (Vegan)
+- Pappardelle with Lamb Ragù: Wide ribbon pasta with slow-cooked lamb — ₹1,899
+
+Pizza:
+- Margherita: San Marzano tomatoes, fresh mozzarella, basil — ₹1,249
+- Quattro Formaggi: Four cheese blend with truffle oil — ₹1,499
+- Prosciutto e Rucola: Prosciutto, arugula, shaved parmesan — ₹1,599
+- Vegetariana: Grilled vegetables, olives, artichokes — ₹1,299 (Vegan cheese available)
+- Diavola: Spicy salami, mozzarella, chili flakes, fresh basil — ₹1,449
+- BBQ Chicken Pizza: Tandoori-spiced chicken, BBQ sauce, red onion, cilantro — ₹1,549
+- Truffle Pizza: Mozzarella, mushrooms, truffle cream, arugula — ₹1,799
+- Calzone: Folded pizza with ricotta, ham, mushrooms, mozzarella — ₹1,399
+
+Seafood:
+- Grilled Branzino: Mediterranean sea bass with lemon herb butter — ₹2,499
+- Seafood Linguine: Shrimp, mussels, clams in white wine garlic sauce — ₹2,199
+- Pan-Seared Salmon: With roasted vegetables and balsamic reduction — ₹2,099
+- Prawns Fra Diavolo: Tiger prawns in spicy tomato sauce over linguine — ₹2,299
+- Grilled Octopus: Chargrilled octopus with chimichurri and roasted potatoes — ₹2,599
+- Fish and Chips Italian Style: Beer-battered cod with truffle fries and aioli — ₹1,799
+
+Indo-Italian Fusion:
+- Paneer Tikka Pizza: Tandoori paneer, bell peppers, onion, mint chutney drizzle — ₹1,399
+- Butter Chicken Pasta: Creamy butter chicken sauce with penne — ₹1,599
+- Masala Arancini: Risotto balls with spiced potato filling and tamarind chutney — ₹999
+- Chicken Tikka Calzone: Tandoori chicken, mozzarella, onion, green chutney — ₹1,499
+- Dal Makhani Risotto: Creamy black lentil risotto with tempered spices — ₹1,299 (Vegetarian)
+- Tandoori Salmon: Tandoori-marinated salmon with saffron risotto — ₹2,399
+- Keema Bolognese: Indian spiced minced lamb with spaghetti — ₹1,699
+- Malai Broccoli Pizza: Creamy malai broccoli, corn, mozzarella on thin crust — ₹1,349 (Vegetarian)
+
+Desserts:
+- Tiramisu: Classic Italian layered coffee dessert — ₹849
+- Panna Cotta: Vanilla bean with berry compote — ₹749
+- Cannoli: Crispy shell filled with sweet ricotta — ₹649
+- Gelato: Three scoops of house-made gelato — ₹599
+- Chocolate Lava Cake: Warm molten chocolate cake with vanilla gelato — ₹899
+- Affogato: Espresso poured over vanilla gelato — ₹549
+- Gulab Jamun Tiramisu: Indo-Italian fusion — gulab jamun layers with mascarpone cream — ₹949
+- Nutella Pizza: Sweet pizza with Nutella, strawberries, and powdered sugar — ₹799
+
+Beverages:
+- Espresso / Cappuccino: ₹299 / ₹399
+- Italian Sodas: ₹299
+- House Wine (Glass/Bottle): ₹849 / ₹3,399
+- Craft Cocktails: ₹999-₹1,299
+- Fresh Lime Soda: ₹249
+- Mango Lassi: ₹349
+- Iced Tea (Peach/Lemon): ₹299
+- Sparkling Water (Pellegrino): ₹399
+- Masala Chai Latte: ₹349
+- Virgin Mojito: ₹449
+
+SECTION 4: DIETARY ACCOMMODATIONS
+------------------------------------
+We take dietary restrictions very seriously. Our kitchen can accommodate:
+- Gluten-Free: Gluten-free pasta available for an additional ₹149. All risotto dishes are naturally gluten-free.
+- Vegan: Penne Arrabbiata, Spaghetti Aglio e Olio, Vegetariana pizza (with vegan cheese), seasonal salads, and gelato (sorbet options).
+- Nut-Free: Most dishes are nut-free. Please inform your server about any allergies. Note: Gnocchi al Pesto contains pine nuts.
+- Dairy-Free: Several dishes can be modified. Ask your server for details.
+- Halal: Our chicken and lamb are halal-certified.
+- Jain: Select dishes can be prepared without onion and garlic upon request.
+All allergen information is available upon request. Cross-contamination risk exists in our kitchen.
+
+SECTION 5: RESERVATIONS & EVENTS
+-----------------------------------
+Reservations can be made through:
+- Online: www.indoitalian.com/reservations
+- Phone: +91-90000 90000
+- Walk-ins are welcome but reservations are recommended for Friday and Saturday evenings.
+
+We accommodate parties of up to 20 guests in the main dining area.
+Private dining rooms can host 10-30 guests for special events.
+Private dining must be booked at least 2 weeks in advance with a deposit of ₹16,999.
+Catering services available for off-site events (minimum 25 guests).
+Custom menus can be arranged for private events at least 1 week prior.
+
+SECTION 6: LOYALTY PROGRAM
+-----------------------------
+Bella Rewards Program:
+- Earn 1 point per ₹10 spent
+- 100 points = ₹849 reward
+- Birthday reward: Free dessert during your birthday month
+- Members receive early access to seasonal menu launches
+- Sign up at the restaurant or online at www.indoitalian.com/rewards
+
+SECTION 7: STAFF POLICIES
+----------------------------
+Dress code for staff: Black pants, white shirt, restaurant-branded apron.
+All food handlers must have valid food safety certification.
+Staff meals are provided during shifts.
+Tips are pooled and distributed based on hours worked.
+Manager on duty has authority to handle complaints with up to 25% discount.
+
+SECTION 8: PAYMENT & PRICING
+-------------------------------
+We accept cash, all major credit/debit cards, UPI, PhonePe, and Google Pay.
+An automatic gratuity of 18% is added for parties of 8 or more.
+Gift cards are available in denominations of ₹2,000, ₹4,000, and ₹8,500.
+We offer a 10% military and senior citizen discount (with valid ID).
+Corkage fee for outside wine: ₹1,699 per bottle.
+
+SECTION 9: DELIVERY & TAKEOUT
+--------------------------------
+Takeout orders can be placed via phone or through our website.
+Delivery is available within a 5-km radius through Swiggy, Zomato, and our own delivery service.
+Delivery fee: ₹99 (waived for orders over ₹2,000).
+Average delivery time: 30-45 minutes.
+All delivery orders are packed in eco-friendly containers.
+
+SECTION 10: HEALTH & SAFETY
+------------------------------
+Our restaurant maintains an A-grade FSSAI health inspection rating.
+All staff undergo annual food safety training.
+Kitchen temperature logs are maintained every 2 hours.
+Hand sanitizer stations are available at the entrance and restrooms.
+COVID-19 protocols: Enhanced cleaning, air purification systems installed.

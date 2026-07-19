@@ -1,0 +1,9 @@
+streamlit
+transformers
+torch
+datasets
+sentence-transformers
+faiss-cpu
+PyPDF2
+accelerate
+scikit-learn
